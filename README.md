@@ -135,3 +135,7 @@ Alpha。API 可能变动。欢迎安全审计——请提 Issue。
 ## License
 
 Apache-2.0
+
+---
+
+*元极恒一 · ZONGYUAN-ROOT · tanbopiao ｜ 体系主页：[github.com/tanbopiao](https://github.com/tanbopiao)*
